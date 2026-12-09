@@ -1,0 +1,24 @@
+Original rows in supplied file: 5572
+Supplied label counts: ham=4825, spam=747
+Missing messages: 0
+Empty messages: 0
+Whitespace-only messages: 0
+Rows participating in exact duplicate texts: 684
+Rows removed due to conflicting labels: 0
+Cleaned rows: 5169
+Training rows: 4135
+Testing rows: 1034
+
+Message lengths (characters):
+        mean  median
+label               
+ham    70.91   53.00
+spam  137.70  148.00
+
+Findings:
+- The cleaned dataset contains 5169 messages: 4516 ham (87.37%) and 653 spam (12.63%).
+- The classes are imbalanced: ham messages make up 87.37% of the cleaned data, compared with 12.63% spam.
+- Mean message length is 70.91 characters for ham and 137.70 for spam; spam has the larger mean in this dataset.
+- Median message length is 53.00 characters for ham and 148.00 for spam.
+
+The assignment describes 5,574 original messages (4,827 ham and 747 spam). The supplied workspace file contains the counts reported above; it was not modified or supplemented.

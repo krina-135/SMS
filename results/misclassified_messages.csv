@@ -1,0 +1,38 @@
+message,actual_label,predicted_label,prediction_probability,error_type
+Want explicit SEX in [NUMBER] secs? Ring [NUMBER] now! Costs [NUMBER]p/min Gsex POBOX [NUMBER] WC[NUMBER]N [NUMBER]XX,spam,ham,0.8607959594486065,False Negative
+You will recieve your tone within the next [NUMBER]hrs. For Terms and conditions please see Channel U Teletext Pg [NUMBER],spam,ham,0.7667775518364153,False Negative
+Send a logo [NUMBER] ur lover - [NUMBER] names joined by a heart. Txt LOVE NAME[NUMBER] NAME[NUMBER] MOBNO eg LOVE [NAME] [NAME] [NUMBER] to [NUMBER] Yahoo! POBox[NUMBER]W[NUMBER]WQ TxtNO [NUMBER] no ads [NUMBER]p.,spam,ham,0.6484788696573023,False Negative
+"Congrats! [NUMBER] year special cinema pass for [NUMBER] is yours. call [NUMBER] now! C Suprman V, Matrix[NUMBER], StarWars[NUMBER], etc all [NUMBER] FREE! bx[NUMBER]-ip[NUMBER]we. [NUMBER]pm. Dont miss out!",spam,ham,0.6185735998308797,False Negative
+Hi if ur lookin [NUMBER] saucy daytime fun wiv busty married woman Am free all next week Chat now [NUMBER] sort time [NUMBER] [NAME] Calls£[NUMBER]/minMobsmoreLKPOBOX[NUMBER]HP[NUMBER]FL,spam,ham,0.7171226654292164,False Negative
+"TheMob>Hit the link to get a premium Pink Panther game, the new no. [NUMBER] from Sugababes, a crazy Zebra animation or a badass Hoody wallpaper-all [NUMBER] FREE!",spam,ham,0.5712783766938572,False Negative
+As a registered optin subscriber ur draw [NUMBER] £[NUMBER] gift voucher will be entered on receipt of a correct ans to [NUMBER] Whats No[NUMBER] in the BBC charts,spam,ham,0.6690427947189268,False Negative
+ASKED [NUMBER]MOBILE IF [NUMBER] CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L[NUMBER]ER GOT MEGA BILL. [NUMBER] DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £[NUMBER] WANT £[NUMBER],spam,ham,0.9002735555502943,False Negative
+"Customer service announcement. We recently tried to make a delivery to you but were unable to do so, please call [NUMBER] to re-schedule. Ref:[NUMBER]",spam,ham,0.5793572766712004,False Negative
+"Free msg. Sorry, a service you ordered from [NUMBER] could not be delivered as you do not have sufficient credit. Please top up to receive the service.",spam,ham,0.5909893415595178,False Negative
+Are you free now?can i call now?,ham,spam,0.6537158336790079,False Positive
+"Sir, i am waiting for your call, once free please call me.",ham,spam,0.5692242557481155,False Positive
+Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg [NUMBER]day [NUMBER] Lucy x Calls£[NUMBER]/minMobsmoreLKPOBOX[NUMBER]HP[NUMBER]FL,spam,ham,0.9378832760905298,False Negative
+Missed call alert. These numbers called but left no message. [NUMBER],spam,ham,0.8355045573929802,False Negative
+"SMS. ac sun[NUMBER] posts HELLO:""You seem cool, wanted to say hi. HI!!!"" Stop? Send STOP to [NUMBER]",spam,ham,0.6316809311720948,False Negative
+WOW! The Boys R Back. TAKE THAT [NUMBER] UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to [NUMBER]. Trackmarque Ltd info@vipclub[NUMBER]u.,spam,ham,0.5494876655906763,False Negative
+Sunshine Quiz Wkly Q! Win a top Sony DVD player if u know which country Liverpool played in mid week? Txt ansr to [NUMBER]. £[NUMBER] SP:Tyrone,spam,ham,0.5350881961068386,False Negative
+Bought one ringtone and now getting texts costing [NUMBER] pound offering more tones etc,spam,ham,0.7554577585419774,False Negative
+"FreeMsg Hey U, i just got [NUMBER] of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx ([NUMBER]p/rcvd STOP[NUMBER]stop)",spam,ham,0.563932412319351,False Negative
+Babe: U want me dont u baby! Im nasty and have a thing [NUMBER] filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO([NUMBER]msgs),spam,ham,0.9211937322559236,False Negative
+Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo,spam,ham,0.7235770015922386,False Negative
+[NUMBER] FROM [NUMBER] LOST [NUMBER]POUND HELP,spam,ham,0.8145439017194214,False Negative
+"In The Simpsons Movie released in July [NUMBER] name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",spam,ham,0.9549825615524278,False Negative
+Ever thought about living a good life with a perfect partner? Just txt back NAME and AGE to join the mobile community. ([NUMBER]p/SMS),spam,ham,0.6133611426762497,False Negative
+RECPT [NUMBER]. You have ordered a Ringtone. Your order is being processed...,spam,ham,0.7414363890900943,False Negative
+"Xmas & New Years Eve tickets are now on sale from the club, during the day from [NUMBER]am till [NUMBER]pm, and on Thurs, Fri & Sat night this week. They're selling fast!",spam,ham,0.749702602718344,False Negative
+"Latest News! Police station toilet stolen, cops have nothing to go on!",spam,ham,0.8357565024936274,False Negative
+Camera - You are awarded a SiPix Digital Camera! call [NUMBER] fromm landline. Delivery within [NUMBER] days,spam,ham,0.6222825600191446,False Negative
+Want explicit SEX in [NUMBER] secs? Ring [NUMBER] now! Costs [NUMBER]p/min,spam,ham,0.8833259407956421,False Negative
+Glad to see your reply.,ham,spam,0.5140609422560156,False Positive
+Would you like to see my XXX pics they are so hot they were nearly banned in the uk!,spam,ham,0.9090764847171839,False Negative
+[NUMBER] dating service cal;l [NUMBER] box[NUMBER]sk[NUMBER]ch,spam,ham,0.6849712582310208,False Negative
+ringtoneking [NUMBER],spam,ham,0.9163133762523255,False Negative
+I (Career Tel) have added u as a contact on [URL] to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;,ham,spam,0.617924850950963,False Positive
+Dear Voucher Holder [NUMBER] claim your [NUMBER]st class airport lounge passes when using Your holiday voucher call [NUMBER]. When booking quote [NUMBER]st class x [NUMBER],spam,ham,0.730731714921135,False Negative
+Send a logo [NUMBER] ur lover - [NUMBER] names joined by a heart. Txt LOVE NAME[NUMBER] NAME[NUMBER] MOBNO eg LOVE [NAME] [NAME] [NUMBER] to [NUMBER] Yahoo! POBox[NUMBER]W[NUMBER]WQ TxtNO [NUMBER] no ads [NUMBER]p,spam,ham,0.6484788696573023,False Negative
+Burger King - Wanna play footy at a top stadium? Get [NUMBER] Burger King before [NUMBER]st Sept and go Large or Super with Coca-Cola and walk out a winner,spam,ham,0.8622573098552004,False Negative

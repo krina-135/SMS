@@ -1,0 +1,27 @@
+Selected model: Logistic Regression
+Cross-validation spam F1 mean: 0.845372
+Cross-validation spam F1 standard deviation: 0.030759
+Cross-validation spam recall mean: 0.737582
+Test accuracy: 0.964217
+Test spam precision: 0.960784
+Test spam recall: 0.748092
+Test spam F1-score: 0.841202
+Test samples: 1034
+Confusion matrix [[TN, FP], [FN, TP]]: [[899, 4], [33, 98]]
+TN (correctly predicted ham): 899
+FP (ham incorrectly predicted as spam): 4
+FN (spam incorrectly predicted as ham): 33
+TP (correctly predicted spam): 98
+
+Classification report:
+              precision    recall  f1-score   support
+
+         ham       0.96      1.00      0.98       903
+        spam       0.96      0.75      0.84       131
+
+    accuracy                           0.96      1034
+   macro avg       0.96      0.87      0.91      1034
+weighted avg       0.96      0.96      0.96      1034
+
+False positives block genuine messages; false negatives allow spam messages through.
+On this test split, there were 4 false positives and 33 false negatives. The acceptable balance depends on whether blocking genuine messages or allowing spam is more costly for the intended use.

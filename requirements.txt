@@ -1,0 +1,11 @@
+pandas==2.3.3
+numpy==2.2.6; python_version < "3.11"
+numpy==2.4.0; python_version >= "3.11"
+matplotlib==3.10.8
+scikit-learn==1.7.2; python_version < "3.11"
+scikit-learn==1.8.0; python_version >= "3.11"
+joblib==1.5.3
+fastapi
+uvicorn
+streamlit
+requests
